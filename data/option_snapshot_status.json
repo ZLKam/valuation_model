@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-03T19:34:45.802204+00:00",
+  "generated_at": "2026-12-05T01:01:39.460743+00:00",
   "schema_version": 1,
-  "state": "complete",
+  "state": "no_new_snapshots",
   "summary": {
     "attempted": 52,
     "available": 52,
     "configured": 52,
-    "failed": 0,
-    "published_this_run": 52,
-    "saved": 52
+    "failed": 52,
+    "published_this_run": 0,
+    "saved": 0
   },
   "symbols": {
     "AAPL": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Mega-cap and liquid leaders",
-      "last_attempt_at": "2026-12-03T19:34:09.543743+00:00",
+      "last_attempt_at": "2026-12-05T01:00:40.001096+00:00",
       "last_snapshot_at": "2026-12-03T19:34:09.527729+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 55,
@@ -26,11 +26,11 @@
       "symbol": "AAPL"
     },
     "ADI": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:32:18.299690+00:00",
+      "last_attempt_at": "2026-12-05T00:59:35.797477+00:00",
       "last_snapshot_at": "2026-12-03T19:32:18.296039+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 49,
@@ -40,11 +40,11 @@
       "symbol": "ADI"
     },
     "AMAT": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:32:16.168629+00:00",
+      "last_attempt_at": "2026-12-05T00:59:35.797477+00:00",
       "last_snapshot_at": "2026-12-03T19:32:16.159067+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 127,
@@ -54,11 +54,11 @@
       "symbol": "AMAT"
     },
     "AMD": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:32:14.123032+00:00",
+      "last_attempt_at": "2026-12-05T00:59:35.797477+00:00",
       "last_snapshot_at": "2026-12-03T19:32:14.102270+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 181,
@@ -68,11 +68,11 @@
       "symbol": "AMD"
     },
     "AMZN": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Mega-cap and liquid leaders",
-      "last_attempt_at": "2026-12-03T19:32:27.273769+00:00",
+      "last_attempt_at": "2026-12-05T00:59:34.543222+00:00",
       "last_snapshot_at": "2026-12-03T19:32:27.254796+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 65,
@@ -82,11 +82,11 @@
       "symbol": "AMZN"
     },
     "ARKK": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Macro and alternative ETFs",
-      "last_attempt_at": "2026-12-03T19:33:58.399574+00:00",
+      "last_attempt_at": "2026-12-05T01:01:01.083127+00:00",
       "last_snapshot_at": "2026-12-03T19:33:58.395257+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 69,
@@ -96,11 +96,11 @@
       "symbol": "ARKK"
     },
     "ARM": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:34:02.432948+00:00",
+      "last_attempt_at": "2026-12-05T01:01:01.083127+00:00",
       "last_snapshot_at": "2026-12-03T19:34:02.426127+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 72,
@@ -110,11 +110,11 @@
       "symbol": "ARM"
     },
     "ASML": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:34:03.449836+00:00",
+      "last_attempt_at": "2026-12-05T01:00:40.001096+00:00",
       "last_snapshot_at": "2026-12-03T19:34:03.435891+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 264,
@@ -124,11 +124,11 @@
       "symbol": "ASML"
     },
     "AVGO": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:33:11.868922+00:00",
+      "last_attempt_at": "2026-12-05T01:00:10.791383+00:00",
       "last_snapshot_at": "2026-12-03T19:33:11.829748+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 199,
@@ -138,11 +138,11 @@
       "symbol": "AVGO"
     },
     "DIA": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Broad market ETFs",
-      "last_attempt_at": "2026-12-03T19:33:04.123013+00:00",
+      "last_attempt_at": "2026-12-05T01:00:16.858036+00:00",
       "last_snapshot_at": "2026-12-03T19:33:04.088860+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 148,
@@ -152,11 +152,11 @@
       "symbol": "DIA"
     },
     "GLD": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Macro and alternative ETFs",
-      "last_attempt_at": "2026-12-03T19:32:12.022357+00:00",
+      "last_attempt_at": "2026-12-05T00:59:35.797477+00:00",
       "last_snapshot_at": "2026-12-03T19:32:11.995409+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 329,
@@ -166,11 +166,11 @@
       "symbol": "GLD"
     },
     "GOOGL": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Mega-cap and liquid leaders",
-      "last_attempt_at": "2026-12-03T19:33:20.462528+00:00",
+      "last_attempt_at": "2026-12-05T01:00:10.791383+00:00",
       "last_snapshot_at": "2026-12-03T19:33:20.432489+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 109,
@@ -180,11 +180,11 @@
       "symbol": "GOOGL"
     },
     "HYG": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Macro and alternative ETFs",
-      "last_attempt_at": "2026-12-03T19:32:15.907355+00:00",
+      "last_attempt_at": "2026-12-05T00:59:34.543222+00:00",
       "last_snapshot_at": "2026-12-03T19:32:15.904856+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 5,
@@ -194,11 +194,11 @@
       "symbol": "HYG"
     },
     "IBIT": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Macro and alternative ETFs",
-      "last_attempt_at": "2026-12-03T19:34:00.471573+00:00",
+      "last_attempt_at": "2026-12-05T01:00:40.001096+00:00",
       "last_snapshot_at": "2026-12-03T19:34:00.459904+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 102,
@@ -208,11 +208,11 @@
       "symbol": "IBIT"
     },
     "INTC": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:32:20.327721+00:00",
+      "last_attempt_at": "2026-12-05T00:59:34.543222+00:00",
       "last_snapshot_at": "2026-12-03T19:32:20.309424+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 85,
@@ -222,11 +222,11 @@
       "symbol": "INTC"
     },
     "IWM": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Broad market ETFs",
-      "last_attempt_at": "2026-12-03T19:33:03.318164+00:00",
+      "last_attempt_at": "2026-12-05T01:00:10.791383+00:00",
       "last_snapshot_at": "2026-12-03T19:33:03.227352+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 111,
@@ -236,11 +236,11 @@
       "symbol": "IWM"
     },
     "KLAC": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:33:14.567870+00:00",
+      "last_attempt_at": "2026-12-05T01:00:16.858036+00:00",
       "last_snapshot_at": "2026-12-03T19:33:14.555416+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 177,
@@ -250,11 +250,11 @@
       "symbol": "KLAC"
     },
     "LRCX": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:33:14.189377+00:00",
+      "last_attempt_at": "2026-12-05T01:00:10.791383+00:00",
       "last_snapshot_at": "2026-12-03T19:33:14.171122+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 88,
@@ -264,11 +264,11 @@
       "symbol": "LRCX"
     },
     "MCHP": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:33:15.990776+00:00",
+      "last_attempt_at": "2026-12-05T01:00:10.791383+00:00",
       "last_snapshot_at": "2026-12-03T19:33:15.984765+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 43,
@@ -278,11 +278,11 @@
       "symbol": "MCHP"
     },
     "META": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Mega-cap and liquid leaders",
-      "last_attempt_at": "2026-12-03T19:32:23.269935+00:00",
+      "last_attempt_at": "2026-12-05T00:59:35.797477+00:00",
       "last_snapshot_at": "2026-12-03T19:32:23.249377+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 206,
@@ -292,11 +292,11 @@
       "symbol": "META"
     },
     "MPWR": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:34:04.371406+00:00",
+      "last_attempt_at": "2026-12-05T01:01:01.083127+00:00",
       "last_snapshot_at": "2026-12-03T19:34:04.369236+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 70,
@@ -306,11 +306,11 @@
       "symbol": "MPWR"
     },
     "MRVL": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:34:05.603146+00:00",
+      "last_attempt_at": "2026-12-05T01:00:40.001096+00:00",
       "last_snapshot_at": "2026-12-03T19:34:05.587102+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 72,
@@ -320,11 +320,11 @@
       "symbol": "MRVL"
     },
     "MSFT": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Mega-cap and liquid leaders",
-      "last_attempt_at": "2026-12-03T19:34:06.495964+00:00",
+      "last_attempt_at": "2026-12-05T01:01:01.083127+00:00",
       "last_snapshot_at": "2026-12-03T19:34:06.482747+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 137,
@@ -334,11 +334,11 @@
       "symbol": "MSFT"
     },
     "MU": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Memory and storage",
-      "last_attempt_at": "2026-12-03T19:32:25.098817+00:00",
+      "last_attempt_at": "2026-12-05T00:59:34.543222+00:00",
       "last_snapshot_at": "2026-12-03T19:32:25.045953+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 379,
@@ -348,11 +348,11 @@
       "symbol": "MU"
     },
     "NVDA": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:32:18.218107+00:00",
+      "last_attempt_at": "2026-12-05T00:59:34.543222+00:00",
       "last_snapshot_at": "2026-12-03T19:32:18.185103+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 318,
@@ -362,11 +362,11 @@
       "symbol": "NVDA"
     },
     "NXPI": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:34:07.242165+00:00",
+      "last_attempt_at": "2026-12-05T01:00:40.001096+00:00",
       "last_snapshot_at": "2026-12-03T19:34:07.239150+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 15,
@@ -376,11 +376,11 @@
       "symbol": "NXPI"
     },
     "ON": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:33:16.380928+00:00",
+      "last_attempt_at": "2026-12-05T01:00:16.858036+00:00",
       "last_snapshot_at": "2026-12-03T19:33:16.374091+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 45,
@@ -390,11 +390,11 @@
       "symbol": "ON"
     },
     "QCOM": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:34:00.429732+00:00",
+      "last_attempt_at": "2026-12-05T01:01:01.083127+00:00",
       "last_snapshot_at": "2026-12-03T19:34:00.425362+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 56,
@@ -404,11 +404,11 @@
       "symbol": "QCOM"
     },
     "QQQ": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Broad market ETFs",
-      "last_attempt_at": "2026-12-03T19:32:05.860633+00:00",
+      "last_attempt_at": "2026-12-05T00:59:35.797477+00:00",
       "last_snapshot_at": "2026-12-03T19:32:05.795090+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 499,
@@ -418,11 +418,11 @@
       "symbol": "QQQ"
     },
     "SLV": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Macro and alternative ETFs",
-      "last_attempt_at": "2026-12-03T19:33:09.659512+00:00",
+      "last_attempt_at": "2026-12-05T01:00:10.791383+00:00",
       "last_snapshot_at": "2026-12-03T19:33:09.622675+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 169,
@@ -432,11 +432,11 @@
       "symbol": "SLV"
     },
     "SMH": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Technology and semiconductor ETFs",
-      "last_attempt_at": "2026-12-03T19:33:54.480187+00:00",
+      "last_attempt_at": "2026-12-05T01:00:40.001096+00:00",
       "last_snapshot_at": "2026-12-03T19:33:54.456342+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 185,
@@ -446,11 +446,11 @@
       "symbol": "SMH"
     },
     "SNDK": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Memory and storage",
-      "last_attempt_at": "2026-12-03T19:32:21.042066+00:00",
+      "last_attempt_at": "2026-12-05T00:59:35.797477+00:00",
       "last_snapshot_at": "2026-12-03T19:32:21.017940+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 377,
@@ -460,11 +460,11 @@
       "symbol": "SNDK"
     },
     "SOXX": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Technology and semiconductor ETFs",
-      "last_attempt_at": "2026-12-03T19:33:52.092581+00:00",
+      "last_attempt_at": "2026-12-05T01:01:01.083127+00:00",
       "last_snapshot_at": "2026-12-03T19:33:52.080963+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 138,
@@ -474,11 +474,11 @@
       "symbol": "SOXX"
     },
     "SPY": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Broad market ETFs",
-      "last_attempt_at": "2026-12-03T19:32:09.540767+00:00",
+      "last_attempt_at": "2026-12-05T00:59:34.543222+00:00",
       "last_snapshot_at": "2026-12-03T19:32:09.397548+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 330,
@@ -488,11 +488,11 @@
       "symbol": "SPY"
     },
     "STX": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Memory and storage",
-      "last_attempt_at": "2026-12-03T19:33:18.711104+00:00",
+      "last_attempt_at": "2026-12-05T01:00:16.858036+00:00",
       "last_snapshot_at": "2026-12-03T19:33:18.694654+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 143,
@@ -502,11 +502,11 @@
       "symbol": "STX"
     },
     "TLT": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Macro and alternative ETFs",
-      "last_attempt_at": "2026-12-03T19:33:56.423322+00:00",
+      "last_attempt_at": "2026-12-05T01:01:01.083127+00:00",
       "last_snapshot_at": "2026-12-03T19:33:56.416929+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 53,
@@ -516,11 +516,11 @@
       "symbol": "TLT"
     },
     "TSLA": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Mega-cap and liquid leaders",
-      "last_attempt_at": "2026-12-03T19:33:21.061043+00:00",
+      "last_attempt_at": "2026-12-05T01:00:16.858036+00:00",
       "last_snapshot_at": "2026-12-03T19:33:21.000412+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 152,
@@ -530,11 +530,11 @@
       "symbol": "TSLA"
     },
     "TSM": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:33:12.214855+00:00",
+      "last_attempt_at": "2026-12-05T01:00:16.858036+00:00",
       "last_snapshot_at": "2026-12-03T19:33:12.175849+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 100,
@@ -544,11 +544,11 @@
       "symbol": "TSM"
     },
     "TXN": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Semiconductors",
-      "last_attempt_at": "2026-12-03T19:32:22.439861+00:00",
+      "last_attempt_at": "2026-12-05T00:59:34.543222+00:00",
       "last_snapshot_at": "2026-12-03T19:32:22.430309+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 64,
@@ -558,11 +558,11 @@
       "symbol": "TXN"
     },
     "USO": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Macro and alternative ETFs",
-      "last_attempt_at": "2026-12-03T19:33:10.074005+00:00",
+      "last_attempt_at": "2026-12-05T01:00:16.858036+00:00",
       "last_snapshot_at": "2026-12-03T19:33:10.039742+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 147,
@@ -572,11 +572,11 @@
       "symbol": "USO"
     },
     "VNQ": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Sector ETFs",
-      "last_attempt_at": "2026-12-03T19:33:07.940141+00:00",
+      "last_attempt_at": "2026-12-05T01:00:16.858036+00:00",
       "last_snapshot_at": "2026-12-03T19:33:07.939131+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 11,
@@ -586,11 +586,11 @@
       "symbol": "VNQ"
     },
     "WDC": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Memory and storage",
-      "last_attempt_at": "2026-12-03T19:33:18.152563+00:00",
+      "last_attempt_at": "2026-12-05T01:00:10.791383+00:00",
       "last_snapshot_at": "2026-12-03T19:33:18.138220+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 103,
@@ -600,11 +600,11 @@
       "symbol": "WDC"
     },
     "XBI": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Sector ETFs",
-      "last_attempt_at": "2026-12-03T19:33:58.382319+00:00",
+      "last_attempt_at": "2026-12-05T01:00:40.001096+00:00",
       "last_snapshot_at": "2026-12-03T19:33:58.375066+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 53,
@@ -614,11 +614,11 @@
       "symbol": "XBI"
     },
     "XLC": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Technology and semiconductor ETFs",
-      "last_attempt_at": "2026-12-03T19:32:07.804059+00:00",
+      "last_attempt_at": "2026-12-05T00:59:35.797477+00:00",
       "last_snapshot_at": "2026-12-03T19:32:07.802169+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 31,
@@ -628,11 +628,11 @@
       "symbol": "XLC"
     },
     "XLE": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Sector ETFs",
-      "last_attempt_at": "2026-12-03T19:33:06.329374+00:00",
+      "last_attempt_at": "2026-12-05T01:00:16.858036+00:00",
       "last_snapshot_at": "2026-12-03T19:33:06.316868+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 60,
@@ -642,11 +642,11 @@
       "symbol": "XLE"
     },
     "XLF": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Sector ETFs",
-      "last_attempt_at": "2026-12-03T19:33:05.335338+00:00",
+      "last_attempt_at": "2026-12-05T01:00:10.791383+00:00",
       "last_snapshot_at": "2026-12-03T19:33:05.320254+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 27,
@@ -656,11 +656,11 @@
       "symbol": "XLF"
     },
     "XLI": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Sector ETFs",
-      "last_attempt_at": "2026-12-03T19:33:54.148918+00:00",
+      "last_attempt_at": "2026-12-05T01:01:01.083127+00:00",
       "last_snapshot_at": "2026-12-03T19:33:54.143849+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 47,
@@ -670,11 +670,11 @@
       "symbol": "XLI"
     },
     "XLK": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Technology and semiconductor ETFs",
-      "last_attempt_at": "2026-12-03T19:32:11.878978+00:00",
+      "last_attempt_at": "2026-12-05T00:59:34.543222+00:00",
       "last_snapshot_at": "2026-12-03T19:32:11.868014+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 103,
@@ -684,11 +684,11 @@
       "symbol": "XLK"
     },
     "XLP": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Sector ETFs",
-      "last_attempt_at": "2026-12-03T19:32:09.739564+00:00",
+      "last_attempt_at": "2026-12-05T00:59:35.797477+00:00",
       "last_snapshot_at": "2026-12-03T19:32:09.733954+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 35,
@@ -698,11 +698,11 @@
       "symbol": "XLP"
     },
     "XLU": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Sector ETFs",
-      "last_attempt_at": "2026-12-03T19:33:07.340136+00:00",
+      "last_attempt_at": "2026-12-05T01:00:10.791383+00:00",
       "last_snapshot_at": "2026-12-03T19:33:07.331437+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 25,
@@ -712,11 +712,11 @@
       "symbol": "XLU"
     },
     "XLV": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Sector ETFs",
-      "last_attempt_at": "2026-12-03T19:33:56.421949+00:00",
+      "last_attempt_at": "2026-12-05T01:00:40.001096+00:00",
       "last_snapshot_at": "2026-12-03T19:33:56.416184+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 63,
@@ -726,11 +726,11 @@
       "symbol": "XLV"
     },
     "XLY": {
-      "attempt_message": "Validated regular-session snapshot saved.",
-      "attempt_status": "saved",
+      "attempt_message": "Refresh skipped outside 09:30-16:00 America/New_York on a weekday.",
+      "attempt_status": "outside_regular_session_window",
       "available": true,
       "category": "Sector ETFs",
-      "last_attempt_at": "2026-12-03T19:32:14.021163+00:00",
+      "last_attempt_at": "2026-12-05T00:59:34.543222+00:00",
       "last_snapshot_at": "2026-12-03T19:32:14.017042+00:00",
       "last_snapshot_market_date": "2026-12-03",
       "marketable_otm_calls": 51,
